@@ -1,0 +1,23 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "gpio_toggle_output",
+            "type": "ccs-debug",
+            "request": "launch",
+            "projectInfo": {
+                "name": "gpio_toggle_output",
+                "resourceId": "/gpio_toggle_output"
+            }
+        },
+        {
+            "name": " Formula_1",
+            "type": "ccs-debug",
+            "request": "launch",
+            "projectInfo": {
+                "name": " Formula_1",
+                "resourceId": "/ Formula_1"
+            }
+        }
+    ]
+}
